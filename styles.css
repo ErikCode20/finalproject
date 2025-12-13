@@ -1,0 +1,188 @@
+html {
+    background-color: lightgray;
+}
+
+a:link, a:visited {
+    color: blue;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: rgb(126, 6, 211);
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 40px;
+    color: darkblue;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.homepage {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+.semantic {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+.video1 {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    padding-bottom: 56.25%;
+    height: 0;
+    margin: 0 auto;
+}
+
+.video1 iframe {
+    position: absolute;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    width: 800px;
+    height: 400px;
+    border: 0;
+}
+
+.studio {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+.video2 {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    padding-bottom: 56.25%;
+    height: 0;
+    margin: 0 auto;
+}
+
+.video2 iframe {
+    position: absolute;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    width: 800px;
+    height: 400px;
+    border: 0;
+}
+
+.forms {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+table {
+    width: 80%;
+    border: 1px solid black;
+    text-align: center;
+    margin-bottom: 20px;
+    align-content: center;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+
+.table {
+    align-items: center;
+    text-align: center;
+}
+
+.layout {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+.video3 {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    padding-bottom: 56.25%;
+    height: 0;
+    margin: 0 auto;
+}
+
+.video3 iframe {
+    position: absolute;
+    justify-content: center;
+    top: 0;
+    left: 0;
+    width: 800px;
+    height: 400px;
+    border: 0;
+}
+
+.accessibility {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+
+.validation {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+.ethics {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+
+
